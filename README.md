@@ -1,57 +1,41 @@
-# ProConvert Studio 📄✨
+<div align="center">
 
-[![Python Version](https://img.shields.io/badge/python-3.7%2B-blue)](https://www.python.org/)
-[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+# ProConvert Studio
 
-**ProConvert Studio** is a comprehensive PDF manipulation toolkit with a modern GUI. Convert, edit, sign, watermark, and secure your PDF documents with ease!
+**A desktop workspace for PDF conversion and document editing.**
 
-## ✨ Features
+![Platform](https://img.shields.io/badge/Platform-Python-2563EB?style=for-the-badge)
 
-### 🔄 **Universal Converter**
-- Images ↔ PDF
-- PDF ↔ Word
-- PDF ↔ PowerPoint
-- PDF → Text/HTML
+[Releases](https://github.com/avraniel/PDF_converter/releases) · [Issues](https://github.com/avraniel/PDF_converter/issues)
 
-### ✏️ **PDF Editor**
-- Rotate, delete, extract pages
-- Thumbnail preview
-- Undo/Redo
+</div>
 
-### 🔀 **PDF Merger**
-- Merge multiple PDFs
-- Drag-drop reordering
+---
 
-### ✍️ **Digital Signatures**
-- Draw and save signatures
-- Apply to PDF
+## Features
 
-### 💧 **Watermark**
-- Text and image watermarks
-- Customizable position and opacity
+| Tool | Capabilities |
+|---|---|
+| Convert | Images, PDF, Word, PowerPoint, text and HTML workflows |
+| Edit | Rotate, delete, extract and preview pages; undo/redo |
+| Merge | Combine PDFs and reorder pages |
+| Sign | Draw and apply signature images |
+| Watermark | Text/image overlays, position and opacity |
+| Crop | Visual selection and margin trimming |
+| Security | PDF encryption and authorized decryption |
+| OCR | Multilingual text recognition |
 
-### ✂️ **Crop & Resize**
-- Visual crop selection
-- Auto-crop margins
+## Run from source
 
-### 🔒 **Security**
-- AES-256 encryption
-- PDF decryption
-
-### 🔍 **OCR**
-- Extract text from PDF/images
-- Multiple language support
-
-## 🚀 Quick Start
-
-### Option 1: Run from source
-```bash
-# Clone the repository
-git clone https://github.com/avraniel/proconvert-studio.git
-cd proconvert-studio
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the application
+```sh
+python -m venv .venv
+# Activate the virtual environment for your shell
+python -m pip install -r requirements.txt
 python proconvert_studio.py
+```
+
+Some conversion and OCR features may require additional system software. A drawn signature is not necessarily a cryptographic digital signature. Keep backups of original documents.
+
+## License
+
+See [licence](licence).
